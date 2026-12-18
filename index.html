@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EV Battery Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>EV Battery Management System</h1>
+    <h2>AIoT Battery Monitoring Dashboard</h2>
+
+    <h3>Battery Information</h3>
+
+    <div class="dashboard">
+        <div class="card">
+            <h3>Voltage</h3>
+            <p id="voltage">11.92V</p>
+        </div>
+
+        <div class="card">
+            <h3>Current</h3>
+            <p id="current">1.36 A</p>
+        </div>
+
+        <div class="card">
+            <h3>Temperature</h3>
+            <p id="temperature">32.4 °C</p>
+        </div>
+
+        <div class="card">
+    <h3>Battery SOC</h3>
+    <p id="soc">78%</p>
+
+    <div class="progress">
+        <div class="progress-fill"></div>
+        <P>Battery Charge:78%</P>
+    </div>
+</div>
+<div class="card">
+    <h3>Battery Health (SOH)</h3>
+    <p id="soh">95%</p>
+    <p id="healthStatus">Battery Condition: GOOD</p>
+</div>
+    </div>
+
+    <h3 id="batteryStatus">Battery Status: NORMAL</h3>
+    <div class="alert">
+    <h3>Temperature Monitoring</h3>
+    <p id="tempStatus">Temperature is NORMAL</p>
+</div>
+    <h3 id="thermalAlert">Thermal Runaway Alert: SAFE</h3>
+<script src="script.js"></script>
+</body>
+</html>

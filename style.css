@@ -1,0 +1,90 @@
+body {
+    background: #101a35;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #38bdf8;
+    font-size: 32px;
+}
+
+h2 {
+    color: white;
+}
+
+h3 {
+    color: #22c55e;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+.card {
+    background: #263d70;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #00000055;
+}
+
+.card h3 {
+    color: #38bdf8;
+}
+
+.card p {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+progress {
+    width: 100%;
+    height: 15px;
+    background: #475569;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 78%;
+    height: 100%;
+    background: #22c55e;
+}
+.alert {
+    background: #183b35;
+    border: 2px solid #22c55e;
+    padding: 15px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 12px;
+}
+
+.alert p {
+    color: #22c55e;
+    font-weight: bold;
+}
+#soh{
+    color:#22c55e;
+    font-size:28px;
+    font-weight:bold;
+}
+.progress {
+    width: 100%;
+    height: 15px;
+    background: #333;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 78%;
+    height: 100%;
+    background: #00ff88;
+    border-radius: 10px;
+}
